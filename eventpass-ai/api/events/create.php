@@ -1,0 +1,1 @@
+<?php require_once __DIR__ . '/../_init.php'; use App\Services\Api; use App\Models\Event; $d=Api::body(); $d['user_id']=$d['user_id']??1; $id=(new Event())->create($d); Api::json(['ok'=>true,'id'=>$id]);
