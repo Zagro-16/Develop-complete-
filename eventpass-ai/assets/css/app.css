@@ -1,0 +1,1 @@
+:root{--night:#0b1020;--violet:#6f42c1;--neon:#29b6f6;}body{background:linear-gradient(135deg,var(--night),#1a1f3f);} .glass{background:rgba(255,255,255,.1);backdrop-filter:blur(12px);border-radius:20px;border:1px solid rgba(255,255,255,.2)}
